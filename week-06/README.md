@@ -1,4 +1,4 @@
-INS306402 - Homework 07
+INS306402 - Homework 06
 Student: Tran Thi Trang (22070501)
 
 Files
