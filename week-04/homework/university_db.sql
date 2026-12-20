@@ -133,7 +133,7 @@ INSERT INTO courses (course_code, title, credits, department_id, instructor_id) 
 ('INS3281', 'Dự án I', 3, 4, 3),
 ('INS3009', 'Khởi nghiệp', 2, 5, 4),
 ('INS2098', 'Nguyên lý kế toán', 3, 2, 2);
-```
+
 
 -- Chèn 10 Đăng ký học
 INSERT INTO enrollments (student_id, course_id, semester_id, grade, grade_letter) VALUES
