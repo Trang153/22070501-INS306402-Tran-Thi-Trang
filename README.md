@@ -1,10 +1,15 @@
 # 22070501-INS306402-Tran-Thi-Trang
 Course: INS3064 — Multimedia Design and Web Development
+
 Class: INS3064-02
+
 GitHub: 
 YouTube: https://www.youtube.com/feed/you
+
 Submissions (Midterm Portfolio: Weeks 01–07)
+
 Week	Assignment	Code	Video
+
 01	Homework 01 — Personal Portfolio: 
 02	Homework 02 — Grade Calculator: https://youtu.be/ok6XEHu1s8k
 03	Homework 03 — Registration & Survey: https://youtu.be/_FcZJNsJpFU
